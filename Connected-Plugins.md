@@ -7,5 +7,6 @@ The following Vim-Plugins are based on vimwiki or support vimwiki:
 
 External Tools:
 * [vimwiki-tools](https://github.com/zweifisch/vimwiki-tools)
+* [vimwiki-todo-jabberbot](https://github.com/mfransen/vimwiki-todo-jabberbot)
 * [vimwiki2org](https://github.com/fasheng/vimwiki2org) – Convert vimwiki to orgmode
 * Pandoc – Convert VimWiki to various other formats

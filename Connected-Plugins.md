@@ -1,11 +1,12 @@
-The following Vim-Plugins are based on vimwiki or support vimwiki:
+_This list is likely incomplete – please help expanding it…_
+
+### The following Vim-Plugins are based on vimwiki or support vimwiki:
 * [calendar-vim](https://github.com/mattn/calendar-vim)
 * [taskwiki](https://github.com/tbabej/taskwiki)
 * [vimwiki-tasks](https://github.com/teranex/vimwiki-tasks)
 * 
-* _this list is likely incomplete – please add more…_
 
-External Tools:
+### External Tools:
 * [vimwiki-tools](https://github.com/zweifisch/vimwiki-tools)
 * [vimwiki-todo-jabberbot](https://github.com/mfransen/vimwiki-todo-jabberbot)
 * [vimwiki2org](https://github.com/fasheng/vimwiki2org) – Convert vimwiki to orgmode

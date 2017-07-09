@@ -7,6 +7,7 @@ _This list is likely incomplete – please help expanding it…_
 * 
 
 ### External Tools:
+* [vimwiki utils](https://github.com/vimwiki/utils)
 * [vimwiki-tools](https://github.com/zweifisch/vimwiki-tools)
 * [vimwiki-todo-jabberbot](https://github.com/mfransen/vimwiki-todo-jabberbot)
 * [vimwiki2org](https://github.com/fasheng/vimwiki2org) – Convert vimwiki to orgmode

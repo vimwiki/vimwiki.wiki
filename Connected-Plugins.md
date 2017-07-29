@@ -12,4 +12,5 @@ _This list is likely incomplete – please help expanding it…_
 * [vimwiki-todo-jabberbot](https://github.com/mfransen/vimwiki-todo-jabberbot)
 * [vimwiki2org](https://github.com/fasheng/vimwiki2org) – Convert vimwiki to orgmode
 * [vwweb](https://github.com/ycpei/vwweb)
+* [vimwiki_markdown](https://github.com/patrickdavey/vimwiki_markdown) – A gem to use for converting vimwiki markdown files to html.
 * Pandoc – Convert VimWiki to various other formats

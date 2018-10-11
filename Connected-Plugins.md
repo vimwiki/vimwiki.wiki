@@ -4,7 +4,9 @@ _This list is likely incomplete – please help expanding it…_
 * [calendar-vim](https://github.com/mattn/calendar-vim)
 * [taskwiki](https://github.com/tbabej/taskwiki)
 * [vimwiki-tasks](https://github.com/teranex/vimwiki-tasks)
-* 
+* [Tagbar](http://majutsushi.github.io/tagbar/)
+  * [Additional script needed](https://raw.githubusercontent.com/vimwiki/utils/master/vwtags.py)
+* …
 
 ### External Tools:
 * [vimwiki utils](https://github.com/vimwiki/utils)

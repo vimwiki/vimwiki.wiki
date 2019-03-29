@@ -1,6 +1,9 @@
-# Vimwiki Troubleshooting
+# Troubleshooting
 
-These steps might help to determine if an issue is related to your setup/configuration or if the problem is a bug in Vimwiki.
+## Minimal Vimrc
+
+These steps might help to determine if an issue is related to your
+setup/configuration or if the problem is a bug in Vimwiki.
 
 1. Clone a fresh copy of the `dev` branch.
     ```sh
@@ -11,7 +14,8 @@ These steps might help to determine if an issue is related to your setup/configu
     ```
 2. Create a minimal `vimrc` (you should still be in `$HOME/vw_tmp`)
     - `vim min_vimrc`
-    - Paste the below text into the opened file. Add any additional Vimwiki settings that are relevant to the issue being tested but keep in minimal!
+    - Paste the below text into the opened file. Add any additional Vimwiki
+      settings that are relevant to the issue being tested but keep in minimal!
     ```vim
     set nocompatible
     filetype plugin on
@@ -27,4 +31,3 @@ These steps might help to determine if an issue is related to your setup/configu
 3. Start vim using the `min_vimrc`
     - `vim -u min_vimrc`
 4. Open up Vimwiki (`\ww`) and verify the issue still occurs.
-

@@ -1,5 +1,3 @@
-# Related Tools
-
 This page contains Vim plugins and external tools that can be used with Vimwiki.
 These lists are incomplete so please _help update them_ if you know of something
 that is missing!

@@ -1,3 +1,5 @@
+# Troubleshooting
+
 ## Minimal Vimrc
 
 These steps might help to determine if an issue is related to your

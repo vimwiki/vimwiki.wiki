@@ -12,11 +12,14 @@ Here are links to the official Vimwiki repositories:
 - [Google Vimwiki group](https://groups.google.com/forum/#!forum/vimwiki)
 - [Freenode Webchat](https://webchat.freenode.net/?channels=#vimwiki)
 
-## Backup Repository
+## Outdated Versions
 
-The original Vimwiki was hosted on Google Code. A backup of this repository can
-be found [here](https://github.com/vimwiki-backup/vimwiki/tree/wiki) but is not
-maintained or in use.
+These links point to some old versions of Vimwiki that are no longer maintained.
+The original Vimwiki was hosted on Google Code which has since shutdown.
+
+- [Google Code Archive](https://code.google.com/archive/p/vimwiki/)
+- [Google Code Backup on Github](https://github.com/vimwiki-backup/vimwiki/tree/wiki)
+- [Vimwiki on vim.org](https://www.vim.org/scripts/script.php?script_id=2226)
 
 ## Related Projects
 

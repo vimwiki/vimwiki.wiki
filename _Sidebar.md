@@ -3,6 +3,6 @@
     - [Related Projects](Home#related-projects)
 - [Troubleshooting](Troubleshooting)
     - [Minimal Vimrc](Troubleshooting#minimal-vimrc)
-- [Related Tools](Related-Tools#related-tools)
+- [Related Tools](Related-Tools)
     - [Vim Plugins](Related-Tools#vim-plugins)
     - [External Tools](Related-Tools#external-tools)

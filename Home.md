@@ -1,5 +1,3 @@
-# Vimwiki Home
-
 Welcome to the vimwiki wiki!
 
 Here are links to the official Vimwiki repositories:

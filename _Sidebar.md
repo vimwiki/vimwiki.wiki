@@ -1,5 +1,5 @@
 - [Home](Home)
-    - [Chat/Forums](Home#chatmailing-list)
+    - [Chat/Forums](Home#chatforums)
     - [Related Projects](Home#related-projects)
 - [Troubleshooting](Troubleshooting)
     - [Minimal Vimrc](Troubleshooting#minimal-vimrc)

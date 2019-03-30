@@ -18,7 +18,7 @@ These links point to some old versions of Vimwiki that are no longer maintained.
 The original Vimwiki was hosted on Google Code which has since shutdown.
 
 - [Google Code Archive](https://code.google.com/archive/p/vimwiki/)
-- [Google Code Backup on Github](https://github.com/vimwiki-backup/vimwiki/tree/wiki)
+- [Google Code Backup on Github](https://github.com/vimwiki-backup/vimwiki)
 - [Vimwiki on vim.org](https://www.vim.org/scripts/script.php?script_id=2226)
 
 ## Related Projects

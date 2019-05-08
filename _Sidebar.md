@@ -1,4 +1,4 @@
-- Vimwiki GitHub Wiki pages
+- GitHub Wiki Pages
     - [Tips and Snips](Tips-and-Snips)
 - [Home](Home)
     - [Related Projects](Home#related-projects)

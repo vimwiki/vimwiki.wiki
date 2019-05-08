@@ -1,4 +1,4 @@
-# Tips and Ideas
+# Tips and Snips
 Vimwiki cannot be all things to all users so here are some tips and code snippets you may find useful for customizing Vimwiki to your liking.
 
 ## Custom folding

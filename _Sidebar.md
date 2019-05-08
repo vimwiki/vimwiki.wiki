@@ -1,3 +1,5 @@
+- Vimwiki GitHub Wiki pages
+  [Tips and Snips](Tips-and-Snips)
 - [Home](Home)
     - [Related Projects](Home#related-projects)
 - [Troubleshooting](Troubleshooting)

@@ -26,3 +26,4 @@ The original Vimwiki was hosted on Google Code which has since shutdown.
 - [wiki.vim](https://github.com/lervag/wiki.vim)
 - [vim-waikiki](https://github.com/fcpg/vim-waikiki)
 - [vim-orgmode](https://github.com/jceb/vim-orgmode)
+- [taskwiki](github taskwiki)

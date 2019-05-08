@@ -2,10 +2,15 @@
 
 **Welcome to the vimwiki wiki!**
 
+## Official Repositories
 Here are links to the official Vimwiki repositories:
 
 - [Vimwiki](https://github.com/vimwiki/vimwiki)
 - [Utilities](https://github.com/vimwiki/utils)
+
+## GitHub Wiki Pages
+
+- [Tips and Snips](Tips-and-Snips)
 
 ## Chat/Forums
 

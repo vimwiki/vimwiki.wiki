@@ -11,7 +11,10 @@ Here are links to the official Vimwiki repositories:
 
 ## GitHub Wiki Pages
 
+Checkout these pages for additional information and tips!
+
 - [Tips and Snips](Tips-and-Snips)
+- [Troubleshooting](Troubleshooting)
 
 ## Chat/Forums
 

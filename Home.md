@@ -36,3 +36,4 @@ The original Vimwiki was hosted on Google Code which has since shutdown.
 - [vim-waikiki](https://github.com/fcpg/vim-waikiki)
 - [vim-orgmode](https://github.com/jceb/vim-orgmode)
 - [taskwiki](https://github.com/tbabej/taskwiki)
+- [vim-notes](https://github.com/xolox/vim-notes)
